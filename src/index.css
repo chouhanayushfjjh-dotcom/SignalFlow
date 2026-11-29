@@ -1,0 +1,21 @@
+@tailwind base;
+ @tailwind components;
+ @tailwind utilities;
+
+:root {
+  --bg-primary: #0f172a;
+  --bg-secondary: #1e293b;
+  --text-primary: #e2e8f0;
+  --accent: #3b82f6;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+input, textarea {
+  background-color: var(--bg-secondary);
+  border: 1px solid #334155;
+  border-radius: 4px;
+}
