@@ -1,0 +1,22 @@
+{
+  "name": "SignalFlow",
+  "short_name": "SignalFlow",
+  "start_url": "/SignalFlow/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#3b82f6",
+  "orientation": "portrait",
+  "scope": "/SignalFlow/",
+  "icons": [
+    {
+      "src": "/SignalFlow/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/SignalFlow/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
